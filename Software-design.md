@@ -1,4 +1,5 @@
 All (new) classes are placed under:
+
 s25client/src/mapGenerator
 
 Most important are:
