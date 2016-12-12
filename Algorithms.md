@@ -16,3 +16,6 @@
 * _collection distance_: distance to the tile to consider a point for counting (range: 0-1). Distance of 1.0 means that each point is shifted by the distance of the upper left corner of the map to the bottom right corner.
 * _height function_: a function which describes how to map the point-count for each tile to a height value.
 * _texture mapping_: definition of the textures according to height values
+
+## Landscape placement
+After the execution of the general algorithm there are only height values and textures applied to the s2 map. There are still some missing entities such as the players' headquarters, trees, stones and other resources as well as additional landscape features. Within this chapter I try to discuss physical and non-physical approaches to improve the visual appearance of the map.
