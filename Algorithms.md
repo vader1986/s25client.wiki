@@ -1,8 +1,9 @@
 ## General algorithm
 1. Generate a fixed **number of points** along a regular grid according to the **map size**
-2. Move each point with fixed **velocity** into a direction defined by the **movement strategy**
-3. Move each point within the **boundary condition** away from the boundary
-4. Iterate over each tile of the map
+2. Iterate over each point
+    1. Move point with fixed **velocity** into a direction defined by the **movement strategy**
+    2. Check the **boundary condition** for the point and move the point outside of the boundary area
+3. Iterate over each tile of the map
     1. Count the number of points within the **collection distance** according to the **count strategy**
     2. Apply height values to the tile according to the **height function**
     3. Apply textures to the tile according to the **texture mapping**
