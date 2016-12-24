@@ -2,6 +2,7 @@
 _s25client/src/algorithm_:
 * contains general spatial data structures (int/double point classes)
 * utility classes for point generation and manipulation
+
 _s25client/src/mapGenerator_:
 * classes related to map generation
 
